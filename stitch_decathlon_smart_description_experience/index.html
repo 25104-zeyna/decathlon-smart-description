@@ -1,10 +1,14 @@
 <!DOCTYPE html>
 <html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Decathlon – Smart Product Description</title>
+<title>Découverte Produits — Decathlon Smart Description</title>
 <script>
-  // Redirige vers la version desktop ou mobile de la page d'accueil (Découverte produits)
-  location.replace(window.matchMedia('(max-width: 767px)').matches
-    ? 'd_couverte_produits_decathlon_mobile/code.html'
-    : 'd_couverte_produits_decathlon/code.html');
-</script></head>
-<body><noscript><a href="d_couverte_produits_decathlon/code.html">Ouvrir le site</a></noscript></body></html>
+  // Ouvre directement la page Découverte Produits (version mobile sur petit écran)
+  location.replace((window.matchMedia('(max-width: 767px)').matches ? 'd_couverte_produits_decathlon_mobile/code.html' : 'd_couverte_produits_decathlon/code.html') + location.hash);
+</script>
+<!-- Secours si JavaScript est désactivé (et pour les robots d'audit) -->
+<meta http-equiv="refresh" content="0; url=d_couverte_produits_decathlon/code.html">
+<link rel="canonical" href="d_couverte_produits_decathlon/code.html">
+</head>
+<body style="font-family:system-ui,sans-serif;padding:24px">
+<p>Ouverture de la page <a href="d_couverte_produits_decathlon/code.html">Découverte Produits</a>…</p>
+</body></html>

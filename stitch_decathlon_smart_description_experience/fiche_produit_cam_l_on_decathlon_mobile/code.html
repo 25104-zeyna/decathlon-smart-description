@@ -151,7 +151,6 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
     .cameleon-stage { transition: opacity 250ms cubic-bezier(0.2, 0, 0, 1), transform 250ms cubic-bezier(0.2, 0, 0, 1); }
     .cameleon-morphing { opacity: 0; transform: translateY(8px); }
   </style>
-<link rel="preconnect" href="https://lh3.googleusercontent.com" crossorigin>
 </head>
 <body class="bg-light-surface text-light-on-surface font-body antialiased">
   <div class="min-h-[884px] flex flex-col" data-stitch-vh="min-h-[884px]===min-h-screen">
@@ -215,11 +214,11 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
             <img id="main-sock-img" src="../images/socks_studio_main-800.webp" alt="Chaussettes de sport hautes RS 100 — lot de 3" class="w-full aspect-[4/3] object-cover" width="1200" height="900" fetchpriority="high" decoding="async">
           </div>
           <div class="grid grid-cols-2 gap-gutter-sm">
-            <button type="button" data-img="https://lh3.googleusercontent.com/aida/ALJJyrCzOmD6s9jqjMb7h7twp96Fmb94PhSeTm7tiNvmqEPAXTotUY2KDse5o3X1lfz4BfVSE5e3zL36c7xTgAqmpZDiY0oEITv2cdx8cVJFlXpsCuSEQDIIu-iZZusv1EcjEr3_RnBpfXjOWluuWPtmZzLea_kmE7VTL-t9rKSTpWpBGxrwjZU6EdgDMbM-ipeC-4Q0X-gY-e9Pg8L2N8ghj9lUiyBezz_a69yC5HePsh-KS41-x9ETEbn6BYOr9w" class="sock-thumb rounded-md overflow-hidden border-2 border-light-primary bg-light-surface-container-lowest">
-              <img src="https://lh3.googleusercontent.com/aida/ALJJyrCzOmD6s9jqjMb7h7twp96Fmb94PhSeTm7tiNvmqEPAXTotUY2KDse5o3X1lfz4BfVSE5e3zL36c7xTgAqmpZDiY0oEITv2cdx8cVJFlXpsCuSEQDIIu-iZZusv1EcjEr3_RnBpfXjOWluuWPtmZzLea_kmE7VTL-t9rKSTpWpBGxrwjZU6EdgDMbM-ipeC-4Q0X-gY-e9Pg8L2N8ghj9lUiyBezz_a69yC5HePsh-KS41-x9ETEbn6BYOr9w" alt="Vue d&#39;ensemble" class="w-full h-20 object-cover" width="400" height="300" decoding="async">
+            <button type="button" data-img="../images/chaussettes-blanc-ultra-ensemble.webp" class="sock-thumb rounded-md overflow-hidden border-2 border-light-primary bg-light-surface-container-lowest">
+              <img src="../images/chaussettes-blanc-ultra-ensemble.webp" alt="Vue d&#39;ensemble" class="w-full h-20 object-cover" width="400" height="300" decoding="async">
             </button>
-            <button type="button" data-img="https://lh3.googleusercontent.com/aida/ALJJyrB-5PveVeVBUI4Lgf7GMV-aOnd8wV0u4lNdfk_eedDjfoo8kulxBlrTo6Tz8rNSxUy0QWjbrBvoFHQ7kOpofE9rRhn8efXQDClX3di2IMtDHtnfckZlAtcrfrt5ysjEysbvcJR5meU1e8NOSfJ-u12iP-AFSY3ItbwdrWTVKCZWhPKRtlJ75Y43VB7yBBt4l75DtSRQMf9fh-c2ESXOQIK9t9eoe5A3Fz4CNgMcGKbLc7FG8D54-FiyAn1-1l9UX7y6" class="sock-thumb rounded-md overflow-hidden border border-light-outline-variant bg-light-surface-container-lowest">
-              <img src="https://lh3.googleusercontent.com/aida/ALJJyrB-5PveVeVBUI4Lgf7GMV-aOnd8wV0u4lNdfk_eedDjfoo8kulxBlrTo6Tz8rNSxUy0QWjbrBvoFHQ7kOpofE9rRhn8efXQDClX3di2IMtDHtnfckZlAtcrfrt5ysjEysbvcJR5meU1e8NOSfJ-u12iP-AFSY3ItbwdrWTVKCZWhPKRtlJ75Y43VB7yBBt4l75DtSRQMf9fh-c2ESXOQIK9t9eoe5A3Fz4CNgMcGKbLc7FG8D54-FiyAn1-1l9UX7y6" alt="Détail bouclette confort" class="w-full h-20 object-cover" width="400" height="300" decoding="async">
+            <button type="button" data-img="../images/chaussettes-blanc-ultra-detail.webp" class="sock-thumb rounded-md overflow-hidden border border-light-outline-variant bg-light-surface-container-lowest">
+              <img src="../images/chaussettes-blanc-ultra-detail.webp" alt="Détail bouclette confort" class="w-full h-20 object-cover" width="400" height="300" decoding="async">
             </button>
           </div>
         </div>
@@ -245,8 +244,8 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
           <div class="flex flex-col gap-gutter-xs">
             <span class="font-label text-label-sm text-light-on-surface">Couleur : <strong id="selected-color-label">Blanc ultra</strong></span>
             <div class="flex items-center gap-gutter-sm pt-1">
-              <button type="button" data-color="Blanc ultra" aria-label="Blanc ultra" class="color-btn w-10 h-10 rounded-full bg-light-surface-container-lowest border-2 border-light-primary ring-2 ring-light-primary/20"></button>
-              <button type="button" data-color="Noir fumé" aria-label="Noir fumé" class="color-btn w-10 h-10 rounded-full bg-dark-surface-container-high border border-light-outline-variant"></button>
+              <span class="inline-flex flex-col items-center gap-1"><button type="button" data-color="Blanc ultra" aria-label="Blanc ultra" class="color-btn w-10 h-10 rounded-full bg-light-surface-container-lowest border-2 border-light-primary ring-2 ring-light-primary/20" title="Blanc ultra" style="background-color:#F7F7FF"></button><span class="color-name font-label text-label-sm text-light-on-surface-variant">Blanc ultra</span></span>
+              <span class="inline-flex flex-col items-center gap-1"><button type="button" data-color="Noir fumé" aria-label="Noir fumé" class="color-btn w-10 h-10 rounded-full bg-dark-surface-container-high border border-light-outline-variant" title="Noir fumé" style="background-color:#2C2B2E"></button><span class="color-name font-label text-label-sm text-light-on-surface-variant">Noir fumé</span></span>
             </div>
           </div>
 
@@ -287,7 +286,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
           <h1 class="font-headline text-display-lg-mobile text-dark-on-surface">Vélo gravel SRAM Apex 1x12v</h1>
 
           <div class="relative rounded-lg overflow-hidden border border-dark-outline-variant bg-dark-surface-container-lowest">
-            <img src="https://lh3.googleusercontent.com/aida/ALJJyrAw30kmBB2Yga4G_PU2Ym9WAqVt8UY4GJrUSy_Epwg-6uwe6UpiSK2kFb8QSBGCZ_XHnXwotL8BlRPisDLchZKc4W-tzCYSs68P8wbe9b7Ln3-pZmmHOEdcBh3NEMaPCihpCbhG5702NqnnCHNcTccZmutDDfQ1UeXW8BFvSgKdiJ25hX48SQKoaU6DwFzAy5BCxCIzPI4TAwdIMkh8UAV32kj0dZ14dV4MQptG-KBdIY7VJDBX16ycwz6A" alt="Vélo gravel SRAM Apex 1x12v, GRVL AF Beige" class="w-full aspect-video object-cover" width="1280" height="720" loading="lazy" decoding="async">
+            <img src="../images/velo-grvl-af-beige-creme.webp" alt="Van Rysel GRVL AF – Vélo gravel SRAM Apex 1x12v, coloris Beige Crème" class="w-full aspect-video object-cover" width="1280" height="720" loading="lazy" decoding="async">
             <button type="button" data-hotspot="cadre" style="top: 42%; left: 46%;" class="hotspot-pin absolute -translate-x-1/2 -translate-y-1/2 w-8 h-8 rounded-full bg-dark-primary text-dark-on-primary border-2 border-light-surface-container-lowest font-mono text-mono-sm font-bold flex items-center justify-center">1</button>
             <button type="button" data-hotspot="transmission" style="top: 66%; left: 45%;" class="hotspot-pin absolute -translate-x-1/2 -translate-y-1/2 w-8 h-8 rounded-full bg-dark-surface-container-high text-dark-on-surface border-2 border-light-surface-container-lowest font-mono text-mono-sm font-bold flex items-center justify-center">2</button>
             <button type="button" data-hotspot="freins" style="top: 64%; left: 22%;" class="hotspot-pin absolute -translate-x-1/2 -translate-y-1/2 w-8 h-8 rounded-full bg-dark-surface-container-high text-dark-on-surface border-2 border-light-surface-container-lowest font-mono text-mono-sm font-bold flex items-center justify-center">3</button>
@@ -430,8 +429,8 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
       applyProfile(getSaved('decathlon_profile', 'amateur'));
 
       const sockImages = {
-        'Blanc ultra': ['https://lh3.googleusercontent.com/aida/ALJJyrCzOmD6s9jqjMb7h7twp96Fmb94PhSeTm7tiNvmqEPAXTotUY2KDse5o3X1lfz4BfVSE5e3zL36c7xTgAqmpZDiY0oEITv2cdx8cVJFlXpsCuSEQDIIu-iZZusv1EcjEr3_RnBpfXjOWluuWPtmZzLea_kmE7VTL-t9rKSTpWpBGxrwjZU6EdgDMbM-ipeC-4Q0X-gY-e9Pg8L2N8ghj9lUiyBezz_a69yC5HePsh-KS41-x9ETEbn6BYOr9w', 'https://lh3.googleusercontent.com/aida/ALJJyrB-5PveVeVBUI4Lgf7GMV-aOnd8wV0u4lNdfk_eedDjfoo8kulxBlrTo6Tz8rNSxUy0QWjbrBvoFHQ7kOpofE9rRhn8efXQDClX3di2IMtDHtnfckZlAtcrfrt5ysjEysbvcJR5meU1e8NOSfJ-u12iP-AFSY3ItbwdrWTVKCZWhPKRtlJ75Y43VB7yBBt4l75DtSRQMf9fh-c2ESXOQIK9t9eoe5A3Fz4CNgMcGKbLc7FG8D54-FiyAn1-1l9UX7y6'],
-        'Noir fumé': ['https://lh3.googleusercontent.com/aida/ALJJyrCI_2yhgJCGT7Yy1k30lhs7r3lhrCWPA3OfPjJRLn-lQPztW8gvMpfjjb1PieOwucOfTBI0EzK0XZiy4BI4RUJBDAPixcs1OJu6J8433r4SDwiTTm0iHtjId747M8G2X4YXZ5WIFTS_lobKI5NnzYoWnWi2Bfmz8XzrOfjdvOjD0z79QUpg_EKXOXwjx7TxbVMj5O6hVvAjaVJ-zShxbSp-SGyolcDa12ipzhPP-_U_v60_x3LPKmUDTiGvORM', 'https://lh3.googleusercontent.com/aida/ALJJyrAKQE7TxMEY3-kW4dYdjTnAUat3iOsFkq4zLkEXg1zw38gJKhMf8Y0mG5bMpCCOpfqyd6IvoIpeT7zjDgRK62R85Id0JNEsCjXSI0I7aT4Ttiz_cV8qNFzRqrz6rZuQ8dw_6c6IzcZ4Jrlk4yFGh0Ey--3e_xzMurZyPr083DHNZDJ7BmznJ9vXaHpZz8SMn2toBcr5iSifZlidiJSmYbFGRep9QCto35pC_yI9y4OsTBmskpOgGOGNgf7ZVg']
+        'Blanc ultra': ['../images/chaussettes-blanc-ultra-ensemble.webp', '../images/chaussettes-blanc-ultra-detail.webp'],
+        'Noir fumé': ['../images/chaussettes-noir-fume-ensemble.webp', '../images/chaussettes-noir-fume-detail.webp']
       };
       let activeThumbIdx = 0;
       const mainImg = document.getElementById('main-sock-img');
@@ -533,7 +532,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
           return;
         }
         cartItemsEl.innerHTML = cart.map((item, idx) => {
-          const thumb = item.id === 'van-rysel-grvl-af' ? 'https://lh3.googleusercontent.com/aida/ALJJyrAw30kmBB2Yga4G_PU2Ym9WAqVt8UY4GJrUSy_Epwg-6uwe6UpiSK2kFb8QSBGCZ_XHnXwotL8BlRPisDLchZKc4W-tzCYSs68P8wbe9b7Ln3-pZmmHOEdcBh3NEMaPCihpCbhG5702NqnnCHNcTccZmutDDfQ1UeXW8BFvSgKdiJ25hX48SQKoaU6DwFzAy5BCxCIzPI4TAwdIMkh8UAV32kj0dZ14dV4MQptG-KBdIY7VJDBX16ycwz6A' : ((item.variant || '').includes('Noir fumé') ? 'https://lh3.googleusercontent.com/aida/ALJJyrCI_2yhgJCGT7Yy1k30lhs7r3lhrCWPA3OfPjJRLn-lQPztW8gvMpfjjb1PieOwucOfTBI0EzK0XZiy4BI4RUJBDAPixcs1OJu6J8433r4SDwiTTm0iHtjId747M8G2X4YXZ5WIFTS_lobKI5NnzYoWnWi2Bfmz8XzrOfjdvOjD0z79QUpg_EKXOXwjx7TxbVMj5O6hVvAjaVJ-zShxbSp-SGyolcDa12ipzhPP-_U_v60_x3LPKmUDTiGvORM' : 'https://lh3.googleusercontent.com/aida/ALJJyrCzOmD6s9jqjMb7h7twp96Fmb94PhSeTm7tiNvmqEPAXTotUY2KDse5o3X1lfz4BfVSE5e3zL36c7xTgAqmpZDiY0oEITv2cdx8cVJFlXpsCuSEQDIIu-iZZusv1EcjEr3_RnBpfXjOWluuWPtmZzLea_kmE7VTL-t9rKSTpWpBGxrwjZU6EdgDMbM-ipeC-4Q0X-gY-e9Pg8L2N8ghj9lUiyBezz_a69yC5HePsh-KS41-x9ETEbn6BYOr9w');
+          const thumb = item.id === 'van-rysel-grvl-af' ? '../images/velo-grvl-af-beige-creme.webp' : ((item.variant || '').includes('Noir fumé') ? '../images/chaussettes-noir-fume-ensemble.webp' : '../images/chaussettes-blanc-ultra-ensemble.webp');
           return `
             <div class="p-3 rounded-md bg-light-surface-container-low border border-light-outline-variant flex items-center gap-3">
               <img src="${thumb}" alt="${item.name}" class="w-16 h-16 rounded object-cover shrink-0 border border-light-outline-variant" width="64" height="64">
@@ -616,7 +615,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
         const variant = 'Taille M • Beige Crème';
         const existing = cart.find(i => i.id === 'van-rysel-grvl-af' && i.variant === variant);
         if (existing) existing.qty += 1;
-        else cart.push({ id: 'van-rysel-grvl-af', name: 'Van Rysel GRVL AF SRAM Apex', variant, price: 1149.99, qty: 1 });
+        else cart.push({ id: 'van-rysel-grvl-af', name: 'Van Rysel GRVL AF – Vélo gravel SRAM Apex 1x12v', variant, price: 1149.99, qty: 1 });
         saveCart(cart); renderCart(); cartDrawer.classList.remove('hidden');
       });
       document.getElementById('cart-toggle-btn').addEventListener('click', () => { renderCart(); cartDrawer.classList.remove('hidden'); });
